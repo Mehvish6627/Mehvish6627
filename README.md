@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Mehvish 👋
 
-<!--
-**Mehvish6627/Mehvish6627** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student developer interested in **Python, Flask, OpenCV and AI projects**.
 
-Here are some ideas to get you started:
+## Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [FaceAttend AI — Smart Face Recognition Attendance System](https://github.com/Mehvish6627/face-recognition-attendance-system)
+
+A full-stack semester project that uses a webcam to recognise registered faces and record attendance automatically. It includes:
+
+- Real-time face recognition
+- Age-group and gender estimation
+- Live attendance dashboard
+- Student registration and management
+- Attendance search, filtering and CSV export
+- SQLite database and Socket.IO real-time updates
+
+**Technologies:** Python · Flask · OpenCV · dlib · SQLite · HTML · CSS · JavaScript
+
+## Currently Learning
+
+- Artificial intelligence and computer vision
+- Web development with Python
+- Building practical software projects
+
+Signature: *Mehvish*
