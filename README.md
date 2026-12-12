@@ -1,4 +1,4 @@
-# Hi, I'm Mehvish 👋
+# Hi, I'm Mehvish Qazi 👋
 
 I'm a student developer interested in **Python, Flask, OpenCV and AI projects**.
 
@@ -23,4 +23,4 @@ A full-stack semester project that uses a webcam to recognise registered faces a
 - Web development with Python
 - Building practical software projects
 
-Signature: *Mehvish*
+Signature: *Mehvish Qazi*
